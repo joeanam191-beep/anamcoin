@@ -1,0 +1,2 @@
+# anamcoin
+ 
