@@ -1,0 +1,8 @@
+[project]
+name = "anambit"
+description = "AnamBit SIP-010 fungible token for the Anamcoin project"
+authors = ["anthony"]
+
+[contracts.anambit]
+path = "contracts/anambit.clar"
+depends_on = []
